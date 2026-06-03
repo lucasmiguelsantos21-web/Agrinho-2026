@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrotóxicos em Verduras - Conscientização e Informação</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">🥬 Verduras Seguras</div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#riscos">Riscos</a></li>
+                <li><a href="#alternativas">Alternativas</a></li>
+                <li><a href="#dicas">Dicas Práticas</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Hero -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Agrotóxicos em Verduras</h1>
+                <p>Saiba como proteger sua saúde e a de sua família</p>
+                <button class="cta-button" onclick="document.getElementById('riscos').scrollIntoView({behavior: 'smooth'})">Saiba Mais</button>
+            </div>
+        </section>
+
+        <!-- Seção de Riscos -->
+        <section id="riscos" class="risks-section">
+            <h2>Riscos dos Agrotóxicos à Saúde</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <div class="card-icon">⚠️</div>
+                    <h3>Intoxicação Aguda</h3>
+                    <p>Exposição direta a agrotóxicos pode causar sintomas como náusea, vômitos, dor de cabeça e dificuldade respiratória.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🧬</div>
+                    <h3>Efeitos Crônicos</h3>
+                    <p>Consumo prolongado pode estar associado a problemas neurológicos, endócrinos e até cânceres em órgãos específicos.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">👶</div>
+                    <h3>Risco para Crianças</h3>
+                    <p>Crianças são mais vulneráveis. Agrotóxicos afetam o desenvolvimento cerebral e o sistema imunológico em desenvolvimento.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🌍</div>
+                    <h3>Impacto Ambiental</h3>
+                    <p>Agrotóxicos contaminam solos, água e afetam a biodiversidade, criando um ciclo prejudicial ao ecossistema.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Alternativas -->
+        <section id="alternativas" class="alternatives-section">
+            <h2>Alternativas Seguras</h2>
+            <div class="alternatives-grid">
+                <div class="alt-card">
+                    <h3>🌱 Agricultura Orgânica</h3>
+                    <p>Cultivo sem uso de agrotóxicos sintéticos, utilizando métodos naturais e sustentáveis.</p>
+                </div>
+                <div class="alt-card">
+                    <h3>🏠 Horta Caseira</h3>
+                    <p>Cultive suas próprias verduras em casa, sem risco de contaminação por agrotóxicos.</p>
+                </div>
+                <div class="alt-card">
+                    <h3>🔍 Compre Certificado</h3>
+                    <p>Procure por certificados de agricultura orgânica nas feiras e supermercados.</p>
+                </div>
+                <div class="alt-card">
+                    <h3>👨‍🌾 Apoie Produtores Locais</h3>
+                    <p>Compre diretamente de pequenos produtores que utilizam práticas sustentáveis.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Dicas Práticas -->
+        <section id="dicas" class="tips-section">
+            <h2>Dicas Práticas para Reduzir Exposição</h2>
+            <div class="tips-list">
+                <div class="tip">
+                    <span class="tip-number">1</span>
+                    <div class="tip-content">
+                        <h4>Lave bem as verduras</h4>
+                        <p>Use água corrente abundante. Para maior efetividade, deixe de molho em água com vinagre (1 parte de vinagre para 3 de água) por 15 minutos.</p>
+                    </div>
+                </div>
+                <div class="tip">
+                    <span class="tip-number">2</span>
+                    <div class="tip-content">
+                        <h4>Remova as folhas externas</h4>
+                        <p>As folhas externas concentram mais resíduos. Descarte-as antes de consumir.</p>
+                    </div>
+                </div>
+                <div class="tip">
+                    <span class="tip-number">3</span>
+                    <div class="tip-content">
+                        <h4>Varie o consumo</h4>
+                        <p>Não dependa de um único tipo de verdura. A variedade reduz a exposição a um único agrotóxico.</p>
+                    </div>
+                </div>
+                <div class="tip">
+                    <span class="tip-number">4</span>
+                    <div class="tip-content">
+                        <h4>Descasque quando possível</h4>
+                        <p>Alguns agrotóxicos se concentram na casca. Descasque maçãs, cenoura e outras verduras quando apropriado.</p>
+                    </div>
+                </div>
+                <div class="tip">
+                    <span class="tip-number">5</span>
+                    <div class="tip-content">
+                        <h4>Consulte fontes confiáveis</h4>
+                        <p>Fique atento a análises de defensivos agrícolas de órgãos como ANVISA e IBAMA.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Contato -->
+        <section id="contato" class="contact-section">
+            <h2>Entre em Contato</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensagem:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Conscientização sobre Agrotóxicos em Verduras. Todos os direitos reservados.</p>
+        <p>Desenvolvido com ❤️ para um futuro mais sustentável</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
